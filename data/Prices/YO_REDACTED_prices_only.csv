@@ -1,0 +1,42 @@
+ID,Part_Number,Quantity,Price_1,Price_10,Price_100,Price_1000,Total_1,Total_10,Total_100,Total_1000,Shop,Stock,URL,Note
+Antennas,REDACTED,1,X,X,X,X,X,X,X,X,Farnell,X,REDACTED,
+Batteries,REDACTED,1,X,X,X,X,X,X,X,X,Mouser,X,REDACTED,
+Batteries,REDACTED,1,X,X,X,X,X,X,X,X,TME,X,REDACTED,
+Capacitors,0402B104K500CT,19,0.454,0.034,0.021,0.017,8.626,0.646,0.399,0.323,Mouser,560617,https://www.mouser.pl/ProductDetail/Walsin/0402B104K500CT?qs=wUXugUrL1qxZZEtshDI3SA%3D%3D,
+Capacitors,C0402C475M9PACTU,2,1.29,0.757,0.4946,0.35907,2.58,1.514,0.9892,0.7181,DigiKey,36805,https://www.digikey.com/en/products/detail/kemet/C0402C475M9PACTU/5767551,
+Capacitors,CL05A105KO5NNNC,1,0.651,0.239,0.13,0.063,0.651,0.239,0.13,0.063,Mouser,1270947,https://www.mouser.pl/ProductDetail/Samsung-Electro-Mechanics/CL05A105KO5NNNC?qs=349EhDEZ59pCm%252BzVtNxq%2FQ%3D%3D,
+Capacitors,CL05C0R5BB5NNNC,1,0.2983,0.0767,0.0383,0.0153,0.2983,0.0767,0.0383,0.0153,TME,21830,,
+Capacitors,CL05C101JB5NNNC,1,0.361,0.025,0.013,0.013,0.361,0.025,0.013,0.013,Mouser,304156,https://www.mouser.pl/ProductDetail/Samsung-Electro-Mechanics/CL05C101JB5NNNC?qs=349EhDEZ59paexK6JjA00Q%3D%3D,
+Capacitors,CL05C4R7BB5NNNC,1,0.38,0.1,0.061,0.044,0.38,0.1,0.061,0.044,DIGIKEY,107916,https://www.digikey.at/en/products/detail/murata-electronics/GRM1555C1H4R7BA01D/3845441,Fallback used. APIs: Mouser: no price breaks (stock=0) | URL: https://www.mouser.pl/ProductDetail/Samsung-Electro-Mechanics/CL05C4R7BB5NNNC?qs=No31MmStNcYj4NI%252BB3eVsA%3D%3D; DigiKey: no pricing data (stock=0) | URL: https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05C4R7BB5NNNC/3887360; TME: no price list (stock=0); Farnell: insufficient stock (0 < 1) | URL: 
+Capacitors,CL05C6R8CB5NNNC,2,0.36,0.071,0.0404,0.02421,0.72,0.142,0.0808,0.0484,DigiKey,20721,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05C6R8CB5NNNC/3887379,
+Capacitors,CL10A106MQ8NNNC,3,0.399,0.046,0.046,0.046,1.197,0.138,0.138,0.138,Mouser,542920,https://www.mouser.pl/ProductDetail/Samsung-Electro-Mechanics/CL10A106MQ8NNNC?qs=349EhDEZ59qlB6a%2FjjeGAg%3D%3D,
+Capacitors,GRM1555C1H1R2WA01D,1,0.399,0.16,0.139,0.092,0.399,0.16,0.139,0.092,Mouser,42510,https://www.mouser.pl/ProductDetail/Murata-Electronics/GRM1555C1H1R2WA01D?qs=ouTquLLW2S4ZARlph37hBQ%3D%3D,
+Capacitors,GRM1555C1HR80WA01D,1,0.58,0.235,0.206,0.143,0.58,0.235,0.206,0.143,Mouser,64242,https://www.mouser.pl/ProductDetail/Murata-Electronics/GRM1555C1HR80WA01D?qs=e%252BE4OD6MgMeFgqd2x2fb4w%3D%3D,
+Capacitors,GRM155R71C103KA01D,1,0.361,0.017,0.017,0.017,0.361,0.017,0.017,0.017,Mouser,1301498,https://www.mouser.pl/ProductDetail/Murata-Electronics/GRM155R71C103KA01D?qs=8YPuuxuUzMI%252B9QLnzeLwhQ%3D%3D,
+Diodes,1PS79SB40.115,1,1.22,0.71,0.469,0.275,1.22,0.71,0.469,0.275,MOUSER,0,https://www.mouser.pl/ProductDetail/Nexperia/1PS79SB40115?qs=P62ublwmbi9KicAXKr8L2A%3D%3D,Fallback used. APIs: Mouser: no results; DigiKey: no results; TME: insufficient stock (0 < 1) | URL: ; Farnell: no results
+Diodes,IN-S66TATRGB,1,1.23,0.76,0.643,0.483,1.23,0.76,0.643,0.483,Mouser,6596,https://www.mouser.pl/ProductDetail/Inolux/IN-S66TATRGB?qs=fAHHVMwC%252BbgQTs8s%252BcNqZg%3D%3D,
+Enclosures,REDACTED,1,X,X,X,X,X,X,X,X,TME,47,,
+ICs,REDACTED,1,X,X,X,X,X,X,X,X,Mouser,X,REDACTED,
+ICs,REDACTED,1,X,X,X,X,X,X,X,X,Mouser,X,REDACTED,
+Inductors,BLM15AX601SN1D,3,0.361,0.172,0.122,0.088,1.083,0.516,0.366,0.264,Mouser,191189,https://www.mouser.pl/ProductDetail/Murata-Electronics/BLM15AX601SN1D?qs=MY6wChARw2zrjX4xpWbUQA%3D%3D,
+Inductors,LQG15HS3N6S02D,1,0.361,0.13,0.109,0.092,0.361,0.13,0.109,0.092,Mouser,7581,https://www.mouser.pl/ProductDetail/Murata-Electronics/LQG15HS3N6S02D?qs=iqM9vbVcCwibNPpJYiziSA%3D%3D,
+Inductors,LQG15HS6N8J02D,1,0.361,0.13,0.109,0.092,0.361,0.13,0.109,0.092,Mouser,21281,https://www.mouser.pl/ProductDetail/Murata-Electronics/LQG15HS6N8J02D?qs=%252BvdzeT3otYvN7n95CxATDQ%3D%3D,
+Inductors,MLZ1608N100LT000,1,0.361,0.298,0.244,0.197,0.361,0.298,0.244,0.197,Mouser,67962,https://www.mouser.pl/ProductDetail/TDK/MLZ1608N100LT000?qs=%2FPzWLGNeQ%252BjWztxz0ZUthw%3D%3D,
+Others,REDACTED,1,3.0,2.6,2.26,1.9,3.0,2.6,2.26,1.9,Mouser,14142,https://www.mouser.pl/ProductDetail/ABRACON/ABS06-107-32.768KHZ-T?qs=5tFv1HeeVJAi%2FcE16ri6Eg%3D%3D,
+Others,REDACTED,1,0.903,0.701,0.571,0.508,0.903,0.701,0.571,0.508,Mouser,591,https://www.mouser.pl/ProductDetail/TDK/DEA162450BT-1295A1?qs=r5DSvlrkXmJWOg7G%2F4pSbg%3D%3D,
+Others,REDACTED,1,1.23,1.07,0.924,0.802,1.23,1.07,0.924,0.802,Mouser,26896,https://www.mouser.pl/ProductDetail/CK/KMT071-NGJ-LHS?qs=CLImetaeaXWuNwSOYRDlyw%3D%3D,
+Others,REDACTED,1,2.1,1.79,1.54,1.33,2.1,1.79,1.54,1.33,Mouser,42654,https://www.mouser.pl/ProductDetail/NDK/NX2016SA-32M-EXS00A-CS06465?qs=w%2Fv1CP2dgqr82b0JjRnv4A%3D%3D,
+Other,REDACTED,1,12.0,14.4,12.0,7.5,12.0,14.4,12.0,7.5,STATIC,1,,Static price (PCB_YO_360)
+Resistors,0402WGJ0000TCE,1,0.013,0.013,0.013,0.013,0.013,0.013,0.013,0.013,Mouser,70000,https://www.mouser.pl/ProductDetail/Royalohm/0402WGJ0000TCE?qs=e8oIoAS2J1S8fQp%252BoLm2NA%3D%3D,
+Resistors,0402WGJ0102TCE,4,0.013,0.013,0.013,0.013,0.052,0.052,0.052,0.052,Mouser,270000,https://www.mouser.pl/ProductDetail/Royalohm/0402WGJ0102TCE?qs=e8oIoAS2J1SYoxZm8cyNww%3D%3D,
+Resistors,0402WGJ0103TCE,6,0.013,0.013,0.013,0.013,0.078,0.078,0.078,0.078,Mouser,340000,https://www.mouser.pl/ProductDetail/Royalohm/0402WGJ0103TCE?qs=e8oIoAS2J1Q%2FbVIzN10Q0g%3D%3D,
+Resistors,0402WGJ0104TCE,2,0.013,0.013,0.013,0.013,0.026,0.026,0.026,0.026,Mouser,420000,https://www.mouser.pl/ProductDetail/Royalohm/0402WGJ0104TCE?qs=e8oIoAS2J1TkRd2tDneJ8w%3D%3D,
+Resistors,0402WGJ0105TCE,2,0.013,0.013,0.013,0.013,0.026,0.026,0.026,0.026,Mouser,280000,https://www.mouser.pl/ProductDetail/Royalohm/0402WGJ0105TCE?qs=e8oIoAS2J1RtHLoy11aDYw%3D%3D,
+Resistors,0402WGJ0220TCE,2,0.013,0.013,0.013,0.013,0.026,0.026,0.026,0.026,Mouser,330000,https://www.mouser.pl/ProductDetail/Royalohm/0402WGJ0220TCE?qs=e8oIoAS2J1QaALUExgeWMg%3D%3D,
+Sensors,REDACTED,1,7.98,7.24,6.35,5.17,7.98,7.24,X,X,TME,1093,,
+Transistors,DMP3098L-7,1,1.77,1.02,0.605,0.462,1.77,1.02,0.605,0.462,Mouser,63878,https://www.mouser.pl/ProductDetail/Diodes-Incorporated/DMP3098L-7?qs=ptj1V1atRAptfFGa76gfNw%3D%3D,
+YO devices,REDACTED,1,X,X,X,X,X,X,X,X,YO_REDACTED,9999,,REDACTED
+Other,Solder paste,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,STATIC,1,,Static price
+Other,Frezowanie,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,STATIC,1,,Static price
+Other,Manual assembly,1,15.0,18.0,15.0,15.0,15.0,18.0,15.0,15.0,STATIC,1,,Static price
+TOTAL,,,,,,,X,X,X,X,,,,

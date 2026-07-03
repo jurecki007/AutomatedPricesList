@@ -1,0 +1,46 @@
+ ,Value,QTY/1 PCB,Less than 100       [PLN without VAT]:,Total price [PLN]:,More than 100        [PLN without VAT]:,Total price [PLN]:,More than 1000   [PLN without VAT]:,Total price [PLN]:
+Resistor,1kΩ (0402),4,X,X,X,X,X,X
+Resistor,10kΩ (0402),6,X,X,X,X,X,X
+Resistor,100kΩ (0402),2,X,X,X,X,X,X
+Resistor,1MΩ (0402),3,X,X,X,X,X,X
+Resistor,22Ω (0402),2,X,X,X,X,X,X
+Resistor,0Ω (0402),1,X,X,X,X,X,X
+Capacitor,"10μF 6,3V (0603)",3,X,X,X,X,X,X
+Capacitor,1μF 16V (0402),1,X,X,X,X,X,X
+Capacitor,"4,7μF 6,3V (0402)",2,X,X,X,X,X,X
+Capacitor,100nF (0402),18,X,X,X,X,X,X
+Capacitor,100pF (0402),1,X,X,X,X,X,X
+Capacitor,10nF (0402),1,X,X,X,X,X,X
+Capacitor,"4,7pF (0402)",1,X,X,X,X,X,X
+Capacitor,"1,2pF (0402)",1,X,X,X,X,X,X
+Capacitor,"0,5pF (0402)",1,X,X,X,X,X,X
+Capacitor,"0,8pF (0402)",1,X,X,X,X,X,X
+Capacitor,6.8pF (0402),2,X,X,X,X,X,X
+Induction,FB-600 (0402),3,X,X,X,X,X,X
+Induction,10u (0603),1,X,X,X,X,X,X
+Induction,3.6n (0402),1,X,X,X,X,X,X
+Induction,6.8n (0402),1,X,X,X,X,X,X
+Filtr,REDACTED,1,X,X,X,X,X,X
+Diode,1PS79SB40.115,1,X,X,X,X,X,X
+Diode,IN-S66TATRGB,1,X,X,X,X,X,X
+Transistor,IRLML9301,1,X,X,X,X,X,X
+Chip,REDACTED,1,X,X,X,X,X,X
+Chip,REDACTED,1,X,X,X,X,X,X
+Module,REDACTED,1,X,X,X,X,X,X
+Chip,REDACTED,1,X,X,X,X,X,X
+Chip,REDACTED,1,X,X,X,X,X,X
+Other,Crystal 32.768kHz,1,X,X,X,X,X,X
+Other,Crystal 32MHz,1,X,X,X,X,X,X
+Other,REDACTED,1,X,X,X,X,X,X
+Other,REDACTED,1,X,X,X,X,X,X
+Other,REDACTED,1,X,X,X,X,X,X
+Other,REDACTED,1,X,X,X,X,X,X
+Other,REDACTED,1,X,X,X,X,X,X
+Other,PCB for the device,1,X,X,X,X,X,X
+Other,Solder paste,1,X,X,X,X,X,X
+Other,Manual assembly,1,X,X,X,X,X,X
+The total cost of the device when ordering ,,,X,X,X,X,X,X
+,,,,,,,,
+,,,Multiplier Enclosure:,X,,,,
+,,,Multiplier PCB:,X,,,,
+,,,Multiplier assembly:,X,,,,
